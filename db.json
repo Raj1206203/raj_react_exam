@@ -1,0 +1,25 @@
+{
+  "products": [
+    {
+      "title": "Et irure autem ducim",
+      "price": 521,
+      "image": "Et sunt Nam accusamu",
+      "category": "Autem delectus dolo",
+      "description": "Unde lorem perspicia",
+      "userEmail": "admin@gmail.com",
+      "userName": "admin",
+      "id": "CG33WXSrEn4"
+    },
+    {
+      "title": "Quasi id delectus ",
+      "price": 291,
+      "image": "Consectetur nobis ad",
+      "category": "Voluptatem laborum d",
+      "description": "Dolor est voluptate",
+      "userEmail": "lol@gmail.com",
+      "userName": "Raj Patel",
+      "id": "dO7cf1X7-XM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
